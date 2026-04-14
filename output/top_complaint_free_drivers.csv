@@ -1,4 +1,4 @@
-﻿driver_id,total_trips,complaint_count
-D0008,55,0
-D0013,44,0
-D0016,40,0
+﻿driver_id,total_trips,complaint_proxy,abnormal_count,fraud_count
+D0008,55,0,0,0
+D0027,49,0,0,0
+D0030,51,0,0,0
