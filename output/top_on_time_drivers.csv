@@ -1,4 +1,4 @@
-﻿driver_id,total_trips,on_time_rate
-D0008,55,100.0
-D0013,44,100.0
-D0016,40,100.0
+﻿driver_id,total_trips,service_quality_score,lines_operated,avg_ride_duration
+D0008,55,100.0,5,63.21818181818182
+D0027,49,100.0,5,64.81632653061224
+D0030,51,100.0,5,63.627450980392155
